@@ -1,0 +1,57 @@
+#root {
+  flex:1;
+  display: flex;
+}
+
+.App{
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.Formulario{
+  display: flex;
+  flex: 2;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.FormContenedor{
+  display: flex;
+  flex-direction: column;
+  margin: 10px;
+  padding: 10px;
+  background-color: white;
+  border-radius: 15px;
+  align-items: center;
+}
+
+.FormContenedor input{
+  margin: 10px 0 ;
+}
+
+.Seccion{
+  flex:1;
+  display: flex;
+  flex-direction: row;
+}
+
+.Listado{
+  display: flex;
+  flex: 3;
+  flex-direction: row;
+  max-height: 100%;
+  overflow-y: scroll;
+}
+
+.Tarjeta{
+  margin:10px;
+  padding:10px;
+  border-radius: 10px;
+  background-color: white;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+
+
