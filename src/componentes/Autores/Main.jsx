@@ -10,13 +10,23 @@ const autoresEjemplo=[
 
 export default function Autores(){
 
-    return(
+    const eliminar = (autor_id) =>{
+
+    }
+
+    const guardar = (datos) => {
+
+    }
+     return(
         <div className="Seccion"
         style={{backgroundColor:"ligthcrayn"}}
         >
-            <FormularioAutores/>
+            <FormularioAutores
+                guardar={(datos) => guardarDatos(datos)}
+            />
             <ListadoAutores
             autores={autoresEjemplo}
+            eliminar={(autor_id) => eliminar(autor_id)}
             />
         </div>
     )
